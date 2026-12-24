@@ -39,7 +39,7 @@ streamlit run src/main.py   # from the repository root
 - Generated pipelines run without validation, including stages that write, such as `$out`. The database user should be read-only.
 - Due dates are compared as text in ISO format. With dates such as `12/31/2023`, as in the screenshot, upcoming dates are never detected.
 - The accuracy of the generated pipelines has not been measured and there are no automated tests.
-- OpenAI has announced the [shutdown of `gpt-4o`](https://developers.openai.com/api/docs/deprecations) for 14 January 2027. The model name is set in `src/query_generator.py`.
+- OpenAI has announced the [shutdown of `gpt-4o`](https://developers.openai.com/api/docs/deprecations) for 14 January 2027. The model name is set in `src/query_generator.py`; a replacement model may also require `temperature=1` on the same line.
 
 ## Licence
 

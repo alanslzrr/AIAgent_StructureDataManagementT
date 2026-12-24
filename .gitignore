@@ -1,0 +1,10 @@
+# Local settings and environments
+.env
+.venv/
+venv/
+
+# Generated files
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store

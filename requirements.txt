@@ -1,0 +1,8 @@
+streamlit==1.69.0
+streamlit-js-eval==1.0.0
+python-dotenv==1.0.0
+pymongo==4.8.0
+langchain-openai==0.1.15
+langchain==0.2.16
+openai==1.35.13
+httpx<0.28

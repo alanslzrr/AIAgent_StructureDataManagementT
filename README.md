@@ -1,6 +1,10 @@
 # Calibration Certificate Assistant (Streamlit)
 
-Prototype for asking questions in natural language about calibration certificates stored in MongoDB. A language model translates each question into a MongoDB aggregation pipeline, the application runs the pipeline and the chat shows the documents returned. A side panel reports the next or last due date among the reference standards used in the calibrations.
+**Ask about calibration certificates without writing database queries.**
+
+This project comes from the need to consult the data of calibration certificates without knowing the query language of the database that stores them. Its main value is direct access to the data from a chat, together with a panel that keeps the due dates of the reference standards in view.
+
+The application is a prototype. A language model translates each question into a MongoDB aggregation pipeline, the application runs the pipeline and the chat shows the documents returned. A side panel reports the next or last due date among the reference standards used in the calibrations.
 
 **Technologies:** Python, Streamlit, LangChain, OpenAI API (`gpt-4o`), MongoDB, LangSmith (optional tracing).
 
